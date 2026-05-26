@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Encuesta de Desarrollo de Software</title>
+</head>
+<body>
+
+  <h1 id="title">Encuesta para Futuros Desarrolladores</h1>
+  <p id="description">Cuéntanos un poco sobre tu ritmo de aprendizaje y tus metas en la programación.</p>
+
+  <form id="survey-form">
+
+    <fieldset>
+      <label id="name-label" for="name">Nombre completo:
+        <input id="name" type="text" placeholder="Ej. Alberto Torres" required />
+      </label>
+
+      <label id="email-label" for="email">Correo electrónico:
+        <input id="email" type="email" placeholder="ejemplo@correo.com" required />
+      </label>
+
+      <label id="number-label" for="number">Edad (opcional):
+        <input id="number" type="number" min="10" max="99" placeholder="17" />
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <label for="dropdown">¿Cuál es tu objetivo principal en la informática?
+        <select id="dropdown" name="goal">
+          <option value="" disabled selected>Selecciona una opción</option>
+          <option value="student">Estudiar un Ciclo Formativo (DAW/SMR)</option>
+          <option value="entrepreneur">Emprender y crear mis propios proyectos (SaaS)</option>
+          <option value="job">Trabajar como programador en una empresa</option>
+        </select>
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <p>¿Cuánto tiempo le dedicas al día a programar?</p>
+      <label for="time-low">
+        <input id="time-low" type="radio" name="study-time" value="low" checked /> Menos de 1 hora
+      </label>
+      <label for="time-mid">
+        <input id="time-mid" type="radio" name="study-time" value="mid" /> Entre 1 y 2 horas
+      </label>
+      <label for="time-high">
+        <input id="time-high" type="radio" name="study-time" value="high" /> Más de 2 horas
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <p>¿Qué tecnologías estás trasteando o quieres aprender? (Selecciona las que quieras)</p>
+      <label for="tech-html">
+        <input id="tech-html" type="checkbox" name="skills" value="html" /> HTML Semántico
+      </label>
+      <label for="tech-css">
+        <input id="tech-css" type="checkbox" name="skills" value="css" /> CSS Diseños
+      </label>
+      <label for="tech-js">
+        <input id="tech-js" type="checkbox" name="skills" value="js" /> JavaScript Lógica
+      </label>
+      <label for="tech-backend">
+        <input id="tech-backend" type="checkbox" name="skills" value="backend" /> Backend (Java / Node.js)
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <label for="comments">¿Tienes algún comentario o proyecto en mente que quieras desarrollar?
+        <textarea id="comments" name="comments" rows="4" placeholder="Escribe aquí tus ideas..."></textarea>
+      </label>
+    </fieldset>
+
+    <button id="submit" type="submit">Enviar Encuesta</button>
+
+  </form>
+
+</body>
+</html>
